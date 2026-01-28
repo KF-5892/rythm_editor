@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm Pattern Editor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎵 Rhythm Editor <span style="font-size:0.6em; color:#666">Phase 2</span></h1>
+
+    <div class="card">
+        <!-- エディタ -->
+        <div id="editor-content" class="editor-content">
+            <div class="editor-container" id="gridEditor">
+                <!-- JSで生成されます -->
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- モバイル固定コントロール -->
+<div class="fixed-controls">
+    <div class="fixed-controls-inner">
+        <!-- BPMコントロール -->
+        <div class="control-row">
+            <label>BPM: <span id="bpmDisplay">120</span></label>
+            <input type="range" id="bpmSlider" min="40" max="200" value="120">
+        </div>
+
+        <!-- 拍数コントロール -->
+        <div class="control-row">
+            <label>拍数:</label>
+            <button id="beatsMinusBtn" class="btn btn-small">−</button>
+            <span id="beatsDisplay" style="min-width:2em; text-align:center; font-weight:bold;">4</span>
+            <button id="beatsPlusBtn" class="btn btn-small">+</button>
+            <button id="beatsResetBtn" class="btn btn-small" style="margin-left:8px; font-size:12px;">リセット</button>
+        </div>
+
+        <!-- 再生ボタン -->
+        <button id="playPauseBtn" class="btn btn-primary play-btn">▶ 再生</button>
+    </div>
+</div>
+
+<!-- Tone.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.js"></script>
+
+<!-- モジュール読み込み -->
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>
